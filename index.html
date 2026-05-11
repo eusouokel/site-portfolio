@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Página</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- Botão hambúrguer (mobile) -->
+            <button id="btn-menu" class="btn-menu" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul id="nav-menu">
+                <li><a href="#sobre-mim">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <!-- Botão alternar tema -->
+            <button id="btn-tema" class="btn-tema" aria-label="Alternar tema">☀️</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-mim" class="bloco">
+            <div class="conteudo">
+                <div id="img-sobre-mim" class="imagem">
+                    <img src="imgs/sobre-mim.png" alt="Icon representando sobre mim">
+                </div>
+                <div class="texto">
+                    <h2>Olá, eu sou Kelvin</h2>
+                    <p>
+                    Sou um estudante apaixonado por tecnologia.
+                    Decidi estudar para me tornar um profissional qualificado na área em que tanto admiro desde muito novo. Sempre tive interesse em diversas partes da área e muita curiosidade de
+                    entender como as coisas funcionam, desde computadores até sistemas e aplicações web.
+                    </p>
+                    <br>
+                    <p>
+                    Atualmente venho desenvolvendo meus conhecimentos em HTML, CSS e JavaScript,
+                    buscando evoluir constantemente através de estudos e projetos práticos.
+                    Gosto de aprender na prática, explorar novas ferramentas e transformar ideias em experiências funcionais e criativas.
+                    </p>
+                    <br>
+                    <p>
+                    Meu objetivo é crescer profissionalmente na área da tecnologia,
+                    adquirindo cada vez mais experiência e participando de projetos que possam gerar impacto positivo e agregar valor às pessoas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao" class="bloco invertido">
+            <div class="conteudo">
+                <div id="img-formacao" class="imagem">
+                    <img src="imgs/formacao.png" alt="Icon representando formação">
+                </div>
+                <div class="texto">
+                    <h2>Formação</h2>
+                    <p>
+                    Apesar do meu interesse por tecnologia existir desde muito novo, levei um tempo até decidir seguir profissionalmente na área.
+                    Preferi primeiro entender melhor meus objetivos e descobrir o que realmente queria para meu futuro. Depois de um tempo me encontrei e decidi buscar uma formação na área, atualmente estou cursando
+                    Ciência da Computação pela Uninter, onde estou adquirindo conhecimentos técnicos e práticos para me tornar um profissional qualificado e preparado para os desafios do mercado de trabalho.
+                    </p>
+                    <br>
+                    <h3>Conhecimentos em desenvolvimento</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Lógica de Programação</li>
+                        <li>Git e GitHub</li>
+                    </ul>
+                    <br>
+                    <h3>Objetivos</h3>
+                    <p>
+                    Meu objetivo é continuar evoluindo constantemente,
+                    adquirindo experiência prática e desenvolvendo projetos cada vez mais completos na área da tecnologia.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="bloco">
+            <div class="conteudo">
+                <div id="img-portfolio" class="imagem">
+                    <img src="imgs/portfolio.png" alt="Icon representando portfólio">
+                </div>
+                <div class="texto">
+                    <h2>Portfólio</h2>
+                    <p>
+                    Este site representa um dos meus primeiros projetos desenvolvidos como parte da minha jornada de aprendizado na área da tecnologia e desenvolvimento web.
+                    </p>
+                    <br>
+                    <p>
+                    Atualmente estou construindo meus conhecimentos através de estudos, prática e desenvolvimento de projetos pessoais, buscando evoluir constantemente minhas 
+                    habilidades técnicas e criativas.
+                    </p>
+                    <br>
+                    <p>
+                    Meu portfólio continuará sendo atualizado com novos projetos, experiências e conteúdos futuros, acompanhando minha evolução profissional e acadêmica na área da tecnologia.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="bloco invertido">
+            <div class="conteudo">
+                <div id="img-contato" class="imagem">
+                    <img src="imgs/contato.png" alt="Icon representando contato">
+                </div>
+                <div class="texto">
+                    <h2>Contato</h2>
+                    <p>
+                    Se quiser entrar em contato comigo para conversar sobre projetos,
+                    oportunidades ou trocar ideias, envie uma mensagem abaixo.
+                    </p>
+
+                    <form id="formulario" novalidate>
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+
+                        <button type="submit">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <a href="#" class="topo" aria-label="Voltar ao topo">↑</a>
+    <script src="script.js"></script>
+</body>
+</html>
